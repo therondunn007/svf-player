@@ -1,1 +1,6 @@
-{"apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk", "notes": "SVF Player v1.2: remove files from the player only \u2014 the file stays on your phone, nothing is deleted. Use \u22ee on a song (or \ud83d\udeab on a movie/video) and choose \"Remove from player\"; it stays hidden even after a rescan or re-crawl. Bring anything back from Library \u2192 Removed from player, or by adding the file again.", "versionCode": 3, "versionName": "1.2"}
+{
+ "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
+ "notes": "SVF Player v1.3: songs that showed \"Unknown artist\" now get their real artist from the \"Artist - Song\" title (cross-checked against artists already in your library). Any the app is still unsure about are listed in Library \u2192 Unknown artist \u2014 tap \ud83c\udff7\ufe0f to tell it the artist and song or confirm the guess (also \u22ee \u2192 Tag artist / song on any song), or tick several to batch-select and share the list or tag them all with one artist; your tags stick across rescans. Missing album art is fetched online per album \u2014 or the single's artwork when there's no album \u2014 then cached on the phone.",
+ "versionCode": 4,
+ "versionName": "1.3"
+}
