@@ -1,1 +1,1 @@
-{"versionCode":20,"versionName":"1.19","apkUrl":"https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk","notes":"Duplicate finder widened, caption position Below video, swipe-away stops movie, resume everywhere"}
+{"versionCode":21,"versionName":"1.20","apkUrl":"https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk","notes":"Scrolling titles fixed for real: All songs titles start on their own, Recently Played titles restart after scroll away and back, phase survives rebuilds"}
