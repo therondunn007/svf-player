@@ -1,6 +1,1 @@
-{
- "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
- "notes": "SVF Player v1.3: songs that showed \"Unknown artist\" now get their real artist from the \"Artist - Song\" title (cross-checked against artists already in your library). Any the app is still unsure about are listed in Library \u2192 Unknown artist \u2014 tap \ud83c\udff7\ufe0f to tell it the artist and song or confirm the guess (also \u22ee \u2192 Tag artist / song on any song), or tick several to batch-select and share the list or tag them all with one artist; your tags stick across rescans. Missing album art is fetched online per album \u2014 or the single's artwork when there's no album \u2014 then cached on the phone.",
- "versionCode": 4,
- "versionName": "1.3"
-}
+{"apkUrl":"https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk","notes":"SVF Player v1.4: the phone rescans itself every time the app opens — the library shows instantly from the last scan and new music/videos appear on their own (Settings shows how long the last scan took). Equalizer with presets and band sliders, crossfade between songs (up to 12 seconds), and casting to DLNA TVs/speakers on your Wi-Fi. Discover free music legally: Internet Archive Creative Commons search with play/download in the app, plus Bandcamp and Jamendo matched to your taste. Recommended songs now say why they're suggested.","versionCode":5,"versionName":"1.4"}
