@@ -1,5 +1,5 @@
 {
-  "versionCode": 164,
-  "versionName": "2.63",
-  "notes": "Library health now updates live while background work runs — counts move as fixes land, show updating while checking, and refresh fresh when you return to Settings or reopen Library health. If a fix cannot land, Library health now says why (waiting for the next run, no subtitle key, waiting on a year, rate limited). The progress pill reads as progress (Fixing all, 3 of 8 done), never bounces, stays across screens, and shows Done with the result. Rescans coalesce instead of queueing repeated full scans, and routine rescans are incremental. Typing a title like Futurama and pressing Enter now shows search results instead of auto-playing; only play/watch/resume commands play. Seek hardening: a slow-landing seek under background load waits instead of restarting, and the Buffering label always names the seeking engine. Tap mic only, no wake word."
+  "versionCode": 165,
+  "versionName": "2.64",
+  "notes": "Seek fix: plus/minus 10 seconds and scrubbing now wait for the decoder to actually land at the target before resuming, show the frame at the target while paused, and if playback ever snaps back to the beginning after a seek it restarts at the seek target instead of playing from zero. The Buffering label now appears during a seek and names the engine. Scrub preview shows a real frame from the file instead of a blank box. Tap mic only, no wake word."
 }
