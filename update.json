@@ -1,1 +1,8 @@
-{"apkBytes": 96336092, "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk", "notes": "Only the animated splash now \u2014 no system splash, single emblem, bright green ring follows real preload of every tab, Settings, menus and art, completes before opening on Home with everything tappable. Welcome Got it dismisses instantly. Faster taps/player expand, rebuilds never under touch or Now Playing, slider seeks on release, swipe-down from header/artwork, toast clears the fetching pill, Liked Songs title full, sync pill no duplicate, EP albums fill. Tap mic only.", "sha256": "a3d8e4129e959b21f61a6808098ebb983b7102371ede5a4075cab9b13a82c58f", "versionCode": 187, "versionName": "2.86"}
+{
+  "apkBytes": 96340188,
+  "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
+  "notes": "Home/Search/Library tabs swap instantly from cache even while fetching (stale screen refreshes only when idle), selecting a tab always starts at the top, and re-tapping the current tab just returns to the top. ANR fixes: no prefs/SQL commit on the main thread, background library applies defer under taps, progressive rows build in 8ms slices. Splash preload/ring, stable counts and ghost fix preserved. Tap mic only.",
+  "sha256": "c846f2561710a455900b8f1acf9b2cc2139cf0a7281b1c7667ca4f91247c3a49",
+  "versionCode": 188,
+  "versionName": "2.87"
+}
