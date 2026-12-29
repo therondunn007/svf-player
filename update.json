@@ -1,8 +1,8 @@
 {
-  "apkBytes": 94648687,
+  "apkBytes": 94652783,
   "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
-  "notes": "Auto-sync indicator is now a small corner pill that fades to a dot: one combined indicator for subtitle/lyric sync and loudness analysis, tap to expand stage/percent, long-press to stop, brief confirmation then fully gone on finish or failure, hint text only the first few syncs. No centre overlay or toasts over the movie; captions and controls stay clear folded, unfolded, and landscape. Includes v3.02 sync timing and v3.01 Lassie/health fixes.",
-  "sha256": "b650ecfe2c9122a98a9cd761f80144dbed38b2e8d2eb2e008eba3f594e10ea42",
-  "versionCode": 204,
-  "versionName": "3.03"
+  "notes": "Artwork fixed: episode rows fall through still/season/show art and shared downloads paint every waiting row; Recently played and quick-pick tiles use stable collection art that no longer churns or shares one wrong cover; poisoned downloaded-cover cache clears once on upgrade. Returning to the app no longer refreshes the whole Home screen; routine fetching is dot-only. Now Playing no longer flickers or freezes during lyric sync (sync pill in a fixed slot, background rebuilds defer while syncing), pull-down from top/artwork works again, titles sit readable before scrolling. Genre UNDO pill auto-dismisses. Liked count and heart paint instantly and stay truthful through rescan; rescan no longer claims existing songs as new, and a transient partial scan can never drop songs. 4:3 video centres with balanced bars. Includes v3.03 sync indicator, v3.02 sync timing, v3.01 Lassie/health fixes.",
+  "sha256": "d027d76815488b8d5d11ecfc395420954f41be83ee80957b700d18a12740e4fa",
+  "versionCode": 205,
+  "versionName": "3.04"
 }
