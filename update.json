@@ -1,8 +1,8 @@
 {
-  "apkBytes": 94656879,
+  "versionCode": 207,
+  "versionName": "3.06",
   "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
-  "notes": "Lyric sync keeps cadence: line starts regressed from per-word timing, highlight clock 100ms with small lead, align-v3 re-aligns. Season switch atomic, no old/new overlap. Health score no longer drops for starting Fix all; Last run labels agree with health, routine outcomes no longer overwrite explicit. Episode identify chain TVMaze/iTunes plus TMDB/OMDb own-key fallthrough, sources named in Last run. Health dialog sticky header.",
-  "sha256": "6f7f666cd2ca68341ea286afdacefce4e46fc7ad1813354e311103aa66a2ad0c",
-  "versionCode": 206,
-  "versionName": "3.05"
+  "apkBytes": 94739020,
+  "sha256": "ef443ac28daf3c71ba503264845090f82bd21b1609ac6881f1244387df0f8b92",
+  "notes": "Gemini AppFunctions (play/search/resume/like/queue/health, never Settings, Android 16+); headphone Play starts Daily Mix; manual lyric Re-sync always re-aligns; health covers agree; lyrics/artist/genre source fallthrough."
 }
