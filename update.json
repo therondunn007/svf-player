@@ -1,8 +1,8 @@
 {
-  "apkBytes": 94652783,
+  "apkBytes": 94656879,
   "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
-  "notes": "Artwork fixed: episode rows fall through still/season/show art and shared downloads paint every waiting row; Recently played and quick-pick tiles use stable collection art that no longer churns or shares one wrong cover; poisoned downloaded-cover cache clears once on upgrade. Returning to the app no longer refreshes the whole Home screen; routine fetching is dot-only. Now Playing no longer flickers or freezes during lyric sync (sync pill in a fixed slot, background rebuilds defer while syncing), pull-down from top/artwork works again, titles sit readable before scrolling. Genre UNDO pill auto-dismisses. Liked count and heart paint instantly and stay truthful through rescan; rescan no longer claims existing songs as new, and a transient partial scan can never drop songs. 4:3 video centres with balanced bars. Includes v3.03 sync indicator, v3.02 sync timing, v3.01 Lassie/health fixes.",
-  "sha256": "d027d76815488b8d5d11ecfc395420954f41be83ee80957b700d18a12740e4fa",
-  "versionCode": 205,
-  "versionName": "3.04"
+  "notes": "Lyric sync keeps cadence: line starts regressed from per-word timing, highlight clock 100ms with small lead, align-v3 re-aligns. Season switch atomic, no old/new overlap. Health score no longer drops for starting Fix all; Last run labels agree with health, routine outcomes no longer overwrite explicit. Episode identify chain TVMaze/iTunes plus TMDB/OMDb own-key fallthrough, sources named in Last run. Health dialog sticky header.",
+  "sha256": "6f7f666cd2ca68341ea286afdacefce4e46fc7ad1813354e311103aa66a2ad0c",
+  "versionCode": 206,
+  "versionName": "3.05"
 }
