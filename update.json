@@ -1,8 +1,8 @@
 {
-  "versionCode": 207,
-  "versionName": "3.06",
+  "versionCode": 208,
+  "versionName": "3.07",
   "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
-  "apkBytes": 94739020,
-  "sha256": "ef443ac28daf3c71ba503264845090f82bd21b1609ac6881f1244387df0f8b92",
-  "notes": "Gemini AppFunctions (play/search/resume/like/queue/health, never Settings, Android 16+); headphone Play starts Daily Mix; manual lyric Re-sync always re-aligns; health covers agree; lyrics/artist/genre source fallthrough."
+  "apkBytes": 94747280,
+  "sha256": "c38aa1433d5e5983e2c2ab3bfa25017b89196f8eb149f7dc6fd4001d3306f0f2",
+  "notes": "SVF Player v3.07 (versionCode 208); Firebase Test Lab Robo passed 1/1 on Pixel 8 Pro API 35."
 }
