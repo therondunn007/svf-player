@@ -1,1 +1,8 @@
-{"apkBytes": 94640495, "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk", "notes": "Library health tells the truth now: grouped episodes and movies with posters/details no longer count as 'to identify' forever, every Fix all sweep (album, covers, lyrics, artist info, genres, details) has its own health line matching Last run, subtitles searched with none available are parked apart instead of dragging the score, and songs that recovered on another engine clear from stopped-early review instead of piling up to 50. Fix all tries every subtitle job and rotates oldest-miss first so capped stages continue deeper next run.", "sha256": "171ec585615e8a3e0beee46ca6df300b1762d3e058a5a59c9a2c46bdea1b46b3", "versionCode": 201, "versionName": "3.00"}
+{
+  "apkBytes": 94648687,
+  "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
+  "notes": "Auto-sync indicator is now a small corner pill that fades to a dot: one combined indicator for subtitle/lyric sync and loudness analysis, tap to expand stage/percent, long-press to stop, brief confirmation then fully gone on finish or failure, hint text only the first few syncs. No centre overlay or toasts over the movie; captions and controls stay clear folded, unfolded, and landscape. Includes v3.02 sync timing and v3.01 Lassie/health fixes.",
+  "sha256": "b650ecfe2c9122a98a9cd761f80144dbed38b2e8d2eb2e008eba3f594e10ea42",
+  "versionCode": 204,
+  "versionName": "3.03"
+}
