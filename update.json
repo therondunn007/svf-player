@@ -1,8 +1,1 @@
-{
-  "versionCode": 211,
-  "versionName": "3.10",
-  "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
-  "apkBytes": 94755472,
-  "sha256": "2c3bb695b5e6df132ba815f8ffe9d421a66ef5ccb255db5c98bc6b718c3cb4df",
-  "notes": "Fix-all card posts before service start; parked health kept; Waiting for files list; Continue Watching art; titles start readable."
-}
+{"versionCode":213,"versionName":"3.12","apkUrl":"https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk","apkBytes":94759568,"sha256":"e76b84b6fd24922de389ac6fb7cae385b4af6c4586ff3930d816d8376d1a2b89","notes":"Fix all now stops at a 20-minute limit instead of running all night; every stage capped. Possible matches beyond 10 seconds different never auto-link. Waiting liked matching, Fix all resume after Close-all, faster splash."}
