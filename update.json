@@ -1,8 +1,8 @@
 {
-  "versionCode": 210,
-  "versionName": "3.09",
+  "versionCode": 211,
+  "versionName": "3.10",
   "apkUrl": "https://github.com/therondunn007/svf-player/releases/latest/download/svf-player.apk",
-  "apkBytes": 94751376,
-  "sha256": "89b58fc8fc81ec4b29a329f5f84daeccd68306d63a98a4e048639a24ffbcf708",
-  "notes": "SVF Player v3.09 (versionCode 210); Firebase Test Lab Robo passed 1/1 on Pixel 8 Pro API 35."
+  "apkBytes": 94755472,
+  "sha256": "2c3bb695b5e6df132ba815f8ffe9d421a66ef5ccb255db5c98bc6b718c3cb4df",
+  "notes": "Fix-all card posts before service start; parked health kept; Waiting for files list; Continue Watching art; titles start readable."
 }
